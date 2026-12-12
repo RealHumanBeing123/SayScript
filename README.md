@@ -20,6 +20,8 @@ entirely on your computer: your files are never uploaded. After the one-time mod
   It never overwrites a file: if `movie.en.srt` exists, the new one is `movie.en (2).srt`.
 - Dark mode: **View > Theme** (Same as Windows, Light or Dark).
 
+<img width="1920" height="1048" alt="ss9" src="https://github.com/user-attachments/assets/39730019-7eff-4096-b309-a06a456b2bb7" />
+
 ## How to run it (Windows)
 
 1. You do not need to install the right Python yourself. If your computer has Python 3.11 to 3.13 it is used.
